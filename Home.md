@@ -1,6 +1,8 @@
 <center>
 <h1><strong>Welcome to Super FavBook Plus wiki!</strong></h1>
-Extension Version: 1.6.1
+Extension Version: 1.6.1<br/>
+Windows / Mac / Linux<br/>
+Please, use latest version of your Google Chrome the use this extension
 
 <br/><br/>
 
