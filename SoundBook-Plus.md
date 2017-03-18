@@ -3,7 +3,7 @@
 <br/><br/>
 
 <strong>1 -</strong> Open Music Page<br/>
-<strong>2 -</strong> Reload Playlist with name orange in 13<br/>
+<strong>2 -</strong> Reload Playlist with orange name in 13<br/>
 <strong>3 -</strong> Enable/Disable Repeat Music<br/>
 <strong>4 -</strong> Enable/Disable Random<br/>
 <strong>5 -</strong> Prev Music<br/>
