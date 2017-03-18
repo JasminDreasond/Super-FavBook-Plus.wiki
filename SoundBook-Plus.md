@@ -23,7 +23,7 @@
 <strong>19 -</strong> Select all musics in playlist<br/>
 <strong>20 -</strong> Double click to Shortcut Window Mode<br/>
 <strong>21 -</strong> Search Music<br/>
-<strong>22 -</strong> Change quality (Youtube Only)<br/>
+<strong>22 -</strong> Change quality (Youtube Only) and Enable Notifications<br/>
 <strong>23 -</strong> Import Playlist pages (Youtube Only)<br/>
 <strong>24 -</strong> Enable Live Widget Mode<br/>
 <strong>25 -</strong> Number of items in the folder<br/>
