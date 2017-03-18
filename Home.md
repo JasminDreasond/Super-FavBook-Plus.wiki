@@ -1,5 +1,6 @@
 <center>
 <h1><strong>Welcome to Super FavBook Plus wiki!</strong></h1>
+Actual Version: 1.6.1
 
 <br/>
 
