@@ -1,2 +1,7 @@
-Welcome to the Super FavBook Plus wiki!
-Please, select a app in the list.
+<center>
+<h1><strong>Welcome to Super FavBook Plus wiki!</strong></h1>
+
+<br/>
+
+<img src="https://github.com/JackieApkon/Super-FavBook-Plus/blob/master/src/appicons/logo.png?raw=true" alt="logo" height="300" width="300" />
+</center>
