@@ -27,7 +27,7 @@
 <strong>23 -</strong> Import Playlist pages (Youtube Only)<br/>
 <strong>24 -</strong> Enable Live Widget Mode<br/>
 <strong>25 -</strong> Number of items in the folder<br/>
-<strong>26 -</strong> Your folder ID (Use in your chrome://bookmarks/) (Example: chrome://bookmarks/#452 [452 = My Folder ID])
+<strong>26 -</strong> Your folder ID ( Use in your chrome://bookmarks/ ) (Example: chrome://bookmarks/#452 [452 = My Folder ID])
 
 # Shortcut List
 
