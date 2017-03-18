@@ -10,7 +10,7 @@
 <strong>5 -</strong> Expand Folder<br/>
 <strong>6 -</strong> Search Images<br/>
 <strong>7 -</strong> Change load count<br/>
-<strong>8 -</strong> Number of items in the folder and Folder ID (Use in your chrome://bookmarks/) (Example: chrome://bookmarks/#452 [452 = My Folder ID])<br/>
+<strong>8 -</strong> Number of items in the folder and Folder ID ( Use in your chrome://bookmarks/ ) (Example: chrome://bookmarks/#452 [452 = My Folder ID])<br/>
 
 
 # Page Shortcut
