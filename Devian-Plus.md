@@ -19,4 +19,4 @@
 <strong>Down -</strong> Scroll<br/>
 <strong>Right -</strong> Next Image<br/>
 <strong>Left -</strong> Prev Image<br/>
-<strong>Esc-</strong> Exit Gallery Mod<br/>
+<strong>Esc-</strong> Exit Gallery Mode<br/>
