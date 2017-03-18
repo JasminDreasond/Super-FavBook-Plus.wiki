@@ -21,10 +21,26 @@
 <strong>17 -</strong> Rename or replace nickname<br/>
 <strong>18 -</strong> Change Custom Time<br/>
 <strong>19 -</strong> Select all musics in playlist<br/>
-<strong>20 -</strong> Double click to Shortcut Window Mode<br/>
+<strong>20 -</strong> Double click Shortcut Window Mode<br/>
 <strong>21 -</strong> Search Music<br/>
 <strong>22 -</strong> Change quality (Youtube Only) and Enable Notifications<br/>
 <strong>23 -</strong> Import Playlist pages (Youtube Only)<br/>
 <strong>24 -</strong> Enable Live Widget Mode<br/>
 <strong>25 -</strong> Number of items in the folder<br/>
 <strong>26 -</strong> Your folder ID (Use in your chrome://bookmarks/) (Example: chrome://bookmarks/#452 [452 = My Folder ID])
+
+# Shortcut List
+
+Work with Music Shortcut (Edit all buttons in chrome://extensions/)
+
+<strong>-</strong> Play<br/>
+<strong>-</strong> Pause<br/>
+<strong>-</strong> PrevMusic<br/>
+<strong>-</strong> NextMusic<br/>
+
+# Page Shortcut
+
+<strong>Up -</strong> Volume<br/>
+<strong>Down -</strong> Volume<br/>
+<strong>Right -</strong> Progress Bar<br/>
+<strong>Left -</strong> Progress Bar<br/>
