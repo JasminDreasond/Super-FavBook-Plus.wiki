@@ -1,4 +1,3 @@
-<center>
 <h1><strong>Welcome to Super FavBook Plus wiki!</strong></h1>
 Extension Version: 1.6.1<br/>
 Windows / Mac / Linux<br/>
@@ -7,4 +6,13 @@ Please, use latest version of your Google Chrome the use this extension
 <br/><br/>
 
 <img src="https://github.com/JackieApkon/Super-FavBook-Plus/blob/master/src/appicons/logo.png?raw=true" alt="logo" height="300" width="300" />
-</center>
+
+<br/><br/>
+
+# Choose your app
+
+<a herf="https://github.com/JackieApkon/Super-FavBook-Plus/wiki/Devian-Plus"><img src="https://github.com/JackieApkon/Super-FavBook-Plus/blob/master/src/appicons/devianplus.png?raw=true" alt="logo" height="150" width="150" /></a>
+
+<a herf="https://github.com/JackieApkon/Super-FavBook-Plus/wiki/SoundBook-Plus"><img src="https://github.com/JackieApkon/Super-FavBook-Plus/blob/master/src/appicons/soundbookplus.png?raw=true" alt="logo" height="150" width="150" /></a>
+
+<a herf="https://github.com/JackieApkon/Super-FavBook-Plus/wiki/Fanfic-Bookin"><img src="https://github.com/JackieApkon/Super-FavBook-Plus/blob/master/src/appicons/fanficbookinplus.png?raw=true" alt="logo" height="150" width="150" /></a>
