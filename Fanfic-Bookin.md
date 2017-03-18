@@ -7,4 +7,4 @@
 <strong>2 -</strong> Your bookmark<br/>
 <strong>3 -</strong> Expand Folder<br/>
 <strong>4 -</strong> Search Fanfic<br/>
-<strong>5 -</strong> Number of items in the folder and Folder ID (Use in your chrome://bookmarks/) (Example: chrome://bookmarks/#452 [452 = My Folder ID])<br/>
+<strong>5 -</strong> Number of items in the folder and Folder ID ( Use in your chrome://bookmarks/ ) (Example: chrome://bookmarks/#452 [452 = My Folder ID])<br/>
