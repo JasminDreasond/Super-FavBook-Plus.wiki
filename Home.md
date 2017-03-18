@@ -1,8 +1,8 @@
 <center>
 <h1><strong>Welcome to Super FavBook Plus wiki!</strong></h1>
-Actual Version: 1.6.1
+Extension Version: 1.6.1
 
-<br/>
+<br/><br/>
 
 <img src="https://github.com/JackieApkon/Super-FavBook-Plus/blob/master/src/appicons/logo.png?raw=true" alt="logo" height="300" width="300" />
 </center>
