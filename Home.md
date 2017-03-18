@@ -11,8 +11,4 @@ Please, use latest version of your Google Chrome the use this extension
 
 # Choose your app
 
-<a href="https://github.com/JackieApkon/Super-FavBook-Plus/wiki/Devian-Plus"><img src="https://github.com/JackieApkon/Super-FavBook-Plus/blob/master/src/appicons/devianplus.png?raw=true" alt="logo" height="150" width="150" /></a>
-
-<a href="https://github.com/JackieApkon/Super-FavBook-Plus/wiki/SoundBook-Plus"><img src="https://github.com/JackieApkon/Super-FavBook-Plus/blob/master/src/appicons/soundbookplus.png?raw=true" alt="logo" height="150" width="150" /></a>
-
-<a href="https://github.com/JackieApkon/Super-FavBook-Plus/wiki/Fanfic-Bookin"><img src="https://github.com/JackieApkon/Super-FavBook-Plus/blob/master/src/appicons/fanficbookinplus.png?raw=true" alt="logo" height="150" width="150" /></a>
+<a href="https://github.com/JackieApkon/Super-FavBook-Plus/wiki/Devian-Plus"><img src="https://github.com/JackieApkon/Super-FavBook-Plus/blob/master/src/appicons/devianplus.png?raw=true" alt="logo" height="150" width="150" /></a><a href="https://github.com/JackieApkon/Super-FavBook-Plus/wiki/SoundBook-Plus"><img src="https://github.com/JackieApkon/Super-FavBook-Plus/blob/master/src/appicons/soundbookplus.png?raw=true" alt="logo" height="150" width="150" /></a><a href="https://github.com/JackieApkon/Super-FavBook-Plus/wiki/Fanfic-Bookin"><img src="https://github.com/JackieApkon/Super-FavBook-Plus/blob/master/src/appicons/fanficbookinplus.png?raw=true" alt="logo" height="150" width="150" /></a>
