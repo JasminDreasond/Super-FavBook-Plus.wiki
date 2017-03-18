@@ -31,7 +31,7 @@
 
 # Shortcut List
 
-Work with Music Shortcut (Edit all buttons in chrome://extensions/)
+Work with Music Shortcut ( Edit all buttons in chrome://extensions/ )
 
 <strong>-</strong> Play<br/>
 <strong>-</strong> Pause<br/>
