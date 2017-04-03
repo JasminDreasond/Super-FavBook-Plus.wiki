@@ -44,9 +44,15 @@ Work with Music Shortcut ( Edit all buttons in chrome://extensions/ )
 <strong>Down -</strong> Volume<br/>
 <strong>Right -</strong> Progress Bar<br/>
 <strong>Left -</strong> Progress Bar<br/>
+
+<br/>
+
 <strong>ESC -</strong> Exit Full Screen and Live Mode<br/>
 <strong>Z -</strong> Enable and Disable Video<br/>
 <strong>X -</strong> Theatre Mode<br/>
 <strong>F -</strong> Full Screen Mode<br/>
+
+<br/>
+
 <strong>R -</strong> Reload Playlist<br/>
 <strong>C -</strong> Open URL<br/>
