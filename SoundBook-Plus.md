@@ -56,3 +56,9 @@ Work with Music Shortcut ( Edit all buttons in chrome://extensions/ )
 
 <strong>R -</strong> Reload Playlist<br/>
 <strong>C -</strong> Open URL<br/>
+
+<br/>
+
+<strong>I -</strong> Enable / Disable lay Playlist Only Once Option<br/>
+<strong>O -</strong> Enable / Disable Repeat Option<br/>
+<strong>P -</strong> Enable / Disable Random Option<br/>
