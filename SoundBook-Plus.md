@@ -21,7 +21,7 @@
 <strong>17 -</strong> Select all<br/>
 <strong>18 -</strong> App Name (Double click to use Window Mode) / Search midia<br/>
 <strong>19 -</strong> Set quality / Enable Notifications<br/>
-<strong>20 -</strong> Import Pages / Live Mode<br/>
+<strong>20 -</strong> Import Pages (Right Click to open Share Folder) / Live Mode<br/>
 <strong>21 -</strong> Files in the folder / Open App Folder<br/>
 
 # Shortcut List
