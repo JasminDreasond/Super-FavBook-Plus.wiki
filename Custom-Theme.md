@@ -14,6 +14,7 @@ Click with right click in a URL select Download Custom Theme - URL
 <h1>Custom Theme Auto Detect</h1>
 
 <strong>Name:</strong> Theme Name<br/>
+<strong>Notype:</strong> appdevianplus / appsoundbookplus / appfanficbookinplus (Remove Select)<br/>
 <strong>Type:</strong> all / appdevianplus / appsoundbookplus / appfanficbookinplus (Auto Select)<br/>
 <strong>URL:</strong> Profile URL<br/>
 <strong>Page:</strong> Your page<br/>
