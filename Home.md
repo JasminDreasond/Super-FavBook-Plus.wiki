@@ -25,5 +25,4 @@ Download <a href="https://github.com/JackieApkon/Super-FavBook-Plus/blob/master/
 
 Use this <a href="https://jackieapkon.github.io/Chrome-Extension-i18-editor/" target="_blank">software</a> to work with your file. (<a href="https://github.com/JackieApkon/Chrome-Extension-i18-editor" target="_blank">More Info</a>)
 
-<br/>
 Email: jackieapkon@outlook.com.br
