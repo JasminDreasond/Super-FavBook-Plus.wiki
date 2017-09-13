@@ -21,7 +21,7 @@ Please, use latest version of your Google Chrome to use this extension
 <h1><strong>Translator</strong></h1>
 
 Send one translation to your language?<br/>
-Download <a href="https://github.com/JackieApkon/Super-FavBook-Plus/blob/master/src/_locales/en/messages.json" target="_blank">this file</a> and send edited to me in the email with subject: SFV: Translation (Language Name)<br/>
+Download <a href="https://github.com/JackieApkon/Super-FavBook-Plus/blob/master/src/_locales/en/messages.json" target="_blank">this file</a> and send a edited version to me on my email with subject: SFV: Translation (Language Name)<br/>
 
 Use this <a href="https://jackieapkon.github.io/Chrome-Extension-i18-editor/" target="_blank">software</a> to work with your file. (<a href="https://github.com/JackieApkon/Chrome-Extension-i18-editor" target="_blank">More Info</a>)
 
