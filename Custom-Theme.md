@@ -24,6 +24,6 @@ Click with right click in a URL select Download Custom Theme - URL
 
 <h1>My Themes</h1><br/>
 
-Pony Prisma: https://raw.githubusercontent.com/JackieApkon/Super-FavBook-Plus/master/themes/pony_prisma.css
+Pony Prisma: https://raw.githubusercontent.com/jasmindreasond/Super-FavBook-Plus/master/themes/pony_prisma.css
 <br/>
-<img src="https://github.com/JackieApkon/Super-FavBook-Plus/blob/master/themes/pony_prisma.png?raw=true" alt="yay" />
+<img src="https://github.com/jasmindreasond/Super-FavBook-Plus/blob/master/themes/pony_prisma.png?raw=true" alt="yay" />
